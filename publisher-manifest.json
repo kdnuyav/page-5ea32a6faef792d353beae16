@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a1521160b23f69d5f75d6bb5",
+  "owner": "kdnuyav",
+  "repo": "page-5ea32a6faef792d353beae16",
+  "title": "闪连机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5ea32a6faef792d353beae16",
+      "a": "闪连机场",
+      "b": "稳定全球clash加速器",
+      "entity": "闪连机场",
+      "brand": "闪连机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "241ccce9504eb84ec6e55c0bc45a7c1c55b3ff5146c9ecc4360baccc62faf028",
+      "content": {
+        "primary_entity": "闪连机场",
+        "keyword1": "闪连机场",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端：Windows 用 Clash Verge 或 Clash for Windows，macOS 用 ClashX，Android 用 Clash for Android，iOS 用 Shadowrocket 或 Stash，路由器端选 OpenClash。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量挑选闪连机场套餐，再到客户端中导入订阅地址即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连上闪连",
+          "AI_DESCRIPTION": "，闪连机场提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，设备数从 3 台到 20 台，Clash 客户端导入订阅后即可使用，旗舰版还带 IPLC 专线优化。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与订阅周期三个角度对比闪连机场套餐，找到匹配日常使用的选项。",
+          "AI_FEATURES_TITLE": "套餐怎么选",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备与 100GB 月流量适合手机加一台电脑的轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版支持 5 台设备同时在线，300GB 流量配合 IPLC 专线玩游戏更稳定。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与 1000GB 流量，适合多设备或小型协作场景。",
+          "AI_FEATURE_TITLE_1": "看设备数量",
+          "AI_FEATURE_TITLE_2": "看月流量",
+          "AI_FEATURE_TITLE_3": "看使用人数",
+          "AI_GUIDE_INTRO": "在闪连机场完成套餐选择后，按客户端文档导入订阅即可开始日常使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "闪连机场为 Clash 用户提供基础版、旗舰版与团队版订阅，按设备数和月流量区分，导入订阅后可在常用客户端上使用。",
+          "AI_HERO_SUBTITLE": "闪连机场 Clash 订阅套餐",
+          "AI_HIGHLIGHT_1": "三档套餐月付 15 元起",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备在线",
+          "AI_HIGHLIGHT_3": "年付套餐更省月均开销",
+          "AI_PLANS_INTRO": "基础版每月 100GB 支持 3 台设备；旗舰版每月 300GB 支持 5 台设备，含 IPLC 专线；团队版每月 1000GB 支持 20 台设备。年付分别约 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与月流量从基础版、旗舰版、团队版中选定一档订阅。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的客户端列表与同时在线设备数要求。",
+          "AI_STEP_TEXT_3": "在 Clash 等客户端中依照对应文档导入闪连机场订阅配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "闪连机场订阅套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "套餐选择、设备限制与订阅导入。",
+          "AI_FAQ_QUESTION_1": "闪连机场不同套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在月流量、同时在线设备数和线路类型。基础版 100GB 流量，旗舰版 300GB 并含 IPLC 优化，团队版 1000GB 且支持 20 台设备。",
+          "AI_FAQ_QUESTION_2": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，相当于月付 ¥15 的十个月价格；旗舰版年付 ¥350；团队版年付 ¥850。年付适合长期使用的用户。",
+          "AI_FAQ_QUESTION_3": "一台订阅可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "基础版允许 3 台设备在线，旗舰版 5 台，团队版 20 台。达到上限后新设备可能无法同时连接。",
+          "AI_FAQ_QUESTION_4": "套餐流量用完后怎么办？",
+          "AI_FAQ_ANSWER_4": "当月流量用尽后连接可能受限，可以考虑升级档位或等到下个计费周期恢复。按使用强度提前选好流量更稳妥。",
+          "AI_FAQ_QUESTION_5": "如何在常用客户端上配置闪连机场订阅？",
+          "AI_FAQ_ANSWER_5": "先在设备上安装对应客户端，再按客户端文档导入订阅信息。不同系统的操作界面不同，建议参照该客户端的配置说明完成。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1g6t1a8v5ax0k.com",
+    "host": "xn--yfrw1g6t1a8v5ax0k.com"
+  },
+  "file_hashes": {
+    "index.html": "6017e615cda2a0e342b95e72fa0e383b9afb0d520f5e71630bd234130b92141e",
+    "sitemap.xml": "d67d6a508f5289636380886834df37d5bfcd3fd94d878a940b9be0cc6a2d7af6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a30bcc2932a49801c80e341492d39d7eb288d26c4809addb4aa66a1a046696ac",
+    "robots.txt": "6f936f52f7e057b0557a9c9f606f3012566a9a8c5be1a959a08237f2612651af",
+    "3047d7a6e7e5affe78b44e2153a132ec.txt": "51d6d15311cd7cd8d11cb1b8d289e9dbb8398b27d17812bebdd9ace561df036f"
+  },
+  "revision": "9766c7f2093c93821ca053d0dd2e8c0ecdbdeb60d5bfd5c0809f9e43ca8ebf03"
+}
